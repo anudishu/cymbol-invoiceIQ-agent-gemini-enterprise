@@ -1,0 +1,6 @@
+.env
+*.env
+.deployed_agent
+__pycache__/
+*.pyc
+.venv/
